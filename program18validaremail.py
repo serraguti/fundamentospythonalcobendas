@@ -16,5 +16,19 @@ elif (email.find(".") == 0 or email.endswith(".")):
 elif (email.count("@") > 1):
     print("El email solamente pude contener una @")
 # •	Que exista un punto después de la @
+elif (email.find("@") > email.rfind(".")):
+    print("Debe existir un punto despues de @")
 # •	El dominio de 2 a 4 caracteres
-
+else:
+    # paco.garcia@gmail.org
+    #recuperamos la posicion del ultimo punto
+    ultimo_punto = email.rfind(".")
+    #recuperamos el dominio
+    dominio = email[ultimo_punto + 1:]
+    # la longitud del dominio
+    longitud = len(dominio)
+    if (longitud >= 2 and longitud <= 4):
+        print("Email correcto")
+    else:
+        print("El dominio debe ser de 2 a 4 caracteres")
+print("Fin de programa")
