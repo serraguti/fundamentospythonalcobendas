@@ -10,9 +10,19 @@ def sumarNumeros(texto_numero):
 #Programa de ejecución
 print("Programa sumar números listas")
 textos = []
-for i in range(1, 7):
+#version 1
+# for i in range(1, 7):
+#     contenido = input("Introduzca una serie de numeros: ")
+#     textos.append(contenido)
+
+#version 2
+while (len(textos) < 6):
     contenido = input("Introduzca una serie de numeros: ")
-    textos.append(contenido)
+    #preguntamos si el usuario ya ha introducido textos repetidos
+    if (contenido in textos):
+        print(f"{contenido} ya lo has escrito")
+    else:
+        textos.append(contenido)
 
 for dato in textos:
     suma = sumarNumeros(dato)
