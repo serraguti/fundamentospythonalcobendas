@@ -77,7 +77,22 @@ on doctor.HOSPITAL_COD = hospital.HOSPITAL_COD
 where doctor.SALARIO >= 250000;
 #2) Mostrar cuantas personas están trabajando en cada 
 #departamento y en cada localidad
-
+select count(emp.APELLIDO) as PERSONAS, dept.DNOMBRE
+, dept.LOC
+from emp
+right join dept
+on emp.DEPT_NO = dept.DEPT_NO 
+group by dept.DNOMBRE, dept.LOC;
+#Mostrar el apellido, función, nombre del hospital
+#, nombre de sala de todos los empleados de la plantilla.
+select plantilla.APELLIDO, plantilla.FUNCION
+, hospital.NOMBRE, sala.NOMBRE
+from plantilla 
+inner join hospital
+on plantilla.HOSPITAL_COD = hospital.HOSPITAL_COD 
+inner join sala
+on sala.HOSPITAL_COD = hospital.HOSPITAL_COD
+and sala.SALA_COD = plantilla.SALA_COD; 
 
 
 
