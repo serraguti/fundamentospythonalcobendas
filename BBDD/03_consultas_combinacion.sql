@@ -1,3 +1,4 @@
+use hospital;
 #select TABLA1.CAMPO1, TABLA1.CAMPO2
 #	, TABLA2.CAMPO1, TABLA2.CAMPO2
 #from TABLA1
