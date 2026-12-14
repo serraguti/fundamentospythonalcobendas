@@ -16,6 +16,16 @@ print(row)
 row = cursor.fetchone()
 #dibujamos la segunda fila
 print(row)
+# #Almacenamos los datos en una fila
+row = cursor.fetchone()
+# #dibujamos la primera fila
+print(row)
+row = cursor.fetchone()
+#dibujamos la segunda fila
+print(row)
+row = cursor.fetchone()
+#dibujamos la segunda fila
+print(row)
 #como norma, debemos liberar las conexiones sobre la base 
 #de datos cuando hemos terminado.
 cursor.close()
